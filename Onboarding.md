@@ -20,9 +20,13 @@ Onboarding resources:
 
 ## Development Machine Setup
 Please refer readme file
+
 ## Accounts
-TeamCity
-GitHub
-Log site
-dashboard site
-Azure cloud
+- TeamCity
+- GitHub
+- Log site
+- dashboard site
+- Azure cloud
+- JIRA
+- Sharepoint
+
