@@ -11,11 +11,11 @@ Onboarding resources:
 | [Accounts](#accounts) | Accounts you will need access to |
 
 ## Tools
-TypeScript
-Node
-VS Code(or any IDE you prefer)
-Linux Terminal
-Package manager(Brew for Mac OS)
+- TypeScript
+- Node
+- VS Code(or any IDE you prefer)
+- Linux Terminal
+- Package manager(Brew for Mac OS)
 
 
 ## Development Machine Setup
